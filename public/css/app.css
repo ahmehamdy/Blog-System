@@ -1,0 +1,196 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Layout */
+header {
+    background: #1e293b;
+    padding: 15px 30px;
+}
+
+nav a,
+nav span,
+nav form button {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+nav form button:hover,
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    /* Home على الشمال، Login/Register أو Logout على اليمين */
+    align-items: center;
+}
+
+.nav-left a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 15px;
+}
+
+.nav-right a,
+.nav-right span,
+.nav-right form button {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.nav-right a:hover,
+.nav-right form button:hover {
+    text-decoration: underline;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* Forms */
+form div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Buttons */
+button {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+a.btn {
+    display: inline-block;
+    margin-left: 10px;
+    text-decoration: none;
+    color: #2563eb;
+}
+
+/* Errors */
+.error {
+    color: #dc2626;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Posts list */
+.posts-list {
+    list-style: none;
+}
+
+.posts-list li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.posts-list li:last-child {
+    border-bottom: none;
+}
+
+.posts-list a {
+    font-size: 18px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.posts-list a:hover {
+    text-decoration: underline;
+}
+
+/* Alerts */
+.success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
